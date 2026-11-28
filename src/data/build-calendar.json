@@ -2,6 +2,20 @@
   "source": "Public GitHub commits, dates shown in Asia/Kolkata",
   "entries": [
     {
+      "date": "2026-11-28",
+      "repo": "creator-studio-ramanaidu-primer",
+      "title": "Creator Studio Ramanaidu Primer",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://creator-studio-ramanaidu-primer.vercel.app/",
+      "image": null,
+      "count": 22,
+      "highlights": [
+        "Hero: switch to the ultrawide 6K Hello Aspiring Creators artwork",
+        "Homepage: remove the \"Welcome To The Content Creation World\" section",
+        "Numbering: drop leading zeros site-wide"
+      ]
+    },
+    {
       "date": "2026-11-26",
       "repo": "claude-workflow",
       "title": "Claude Workflow",
@@ -200,6 +214,20 @@
     },
     {
       "date": "2026-11-15",
+      "repo": "creator-studio-ramanaidu-primer",
+      "title": "Creator Studio Ramanaidu Primer",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://creator-studio-ramanaidu-primer.vercel.app/",
+      "image": null,
+      "count": 25,
+      "highlights": [
+        "Highlight 'A Creator School.' in green on the legacy heading",
+        "Homepage flow: idea, proof, programme, decision; learn grid replaces empty welcome band; drop duplicate dates ",
+        "Why-exists as four icon quadrants; remove the module tile strip (CSS v38)"
+      ]
+    },
+    {
+      "date": "2026-11-15",
       "repo": "healara",
       "title": "Healara",
       "description": "A public project by Vamshi Creates.",
@@ -253,6 +281,20 @@
     },
     {
       "date": "2026-11-13",
+      "repo": "creator-studio-ramanaidu-primer",
+      "title": "Creator Studio Ramanaidu Primer",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://creator-studio-ramanaidu-primer.vercel.app/",
+      "image": null,
+      "count": 12,
+      "highlights": [
+        "Buttons: yellow Apply for Cohort 01",
+        "Hero headline: blue underline under Built",
+        "Buttons: green, bold Apply for Cohort 01"
+      ]
+    },
+    {
+      "date": "2026-11-13",
       "repo": "himisha-portfolio",
       "title": "Himisha Portfolio",
       "description": "Portfolio website for Himisha Talasila, brand & marketing strategist in Hyderabad",
@@ -276,6 +318,18 @@
       "highlights": [
         "Plain coloured labels, uniform module cards, mentors after hero CTAs",
         "Restore original fonts and colours; keep cleaner layout"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "repo": "creator-studio-ramanaidu-primer",
+      "title": "Creator Studio Ramanaidu Primer",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://creator-studio-ramanaidu-primer.vercel.app/",
+      "image": null,
+      "count": 1,
+      "highlights": [
+        "Primer-style redesign of Creators' Studio by Ramanaidu"
       ]
     },
     {
