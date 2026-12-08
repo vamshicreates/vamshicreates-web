@@ -2,6 +2,31 @@
   "source": "Public GitHub commits, dates shown in Asia/Kolkata",
   "entries": [
     {
+      "date": "2026-12-07",
+      "repo": "hanuman-chalisa-website",
+      "title": "Hanuman Chalisa Website",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://hanuman-chalisa-website-kohl.vercel.app/",
+      "image": null,
+      "count": 1,
+      "highlights": [
+        "Add blog: Ashta Siddhi and Nav Nidhi, the eight powers and nine treasures of Hanuman"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "repo": "movie-games-adda",
+      "title": "Movie Games Adda",
+      "description": "A black-and-red film quiz for phones and laptops, starting with Tollywood.",
+      "demoUrl": "https://movie-games-adda.vercel.app/",
+      "image": null,
+      "count": 2,
+      "highlights": [
+        "Redeploy so Vercel Web Analytics is active",
+        "Count visits with Vercel Web Analytics"
+      ]
+    },
+    {
       "date": "2026-11-29",
       "repo": "tatvamasi",
       "title": "Tatvamasi",
@@ -309,6 +334,19 @@
     },
     {
       "date": "2026-11-13",
+      "repo": "hanuman-chalisa-website",
+      "title": "Hanuman Chalisa Website",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://hanuman-chalisa-website-kohl.vercel.app/",
+      "image": null,
+      "count": 2,
+      "highlights": [
+        "Ignore local Vercel environment files",
+        "Fix blog navigation routing and add remaining Hanuman character turnaround sheets (Age 20 & Present Stature)"
+      ]
+    },
+    {
+      "date": "2026-11-13",
       "repo": "himisha-portfolio",
       "title": "Himisha Portfolio",
       "description": "Portfolio website for Himisha Talasila, brand & marketing strategist in Hyderabad",
@@ -347,6 +385,18 @@
       ]
     },
     {
+      "date": "2026-11-12",
+      "repo": "hanuman-chalisa-website",
+      "title": "Hanuman Chalisa Website",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://hanuman-chalisa-website-kohl.vercel.app/",
+      "image": null,
+      "count": 1,
+      "highlights": [
+        "Add colorful blog themes, article artwork, and Hanuman character sheets"
+      ]
+    },
+    {
       "date": "2026-11-11",
       "repo": "creator-school-ramanaidu-studios",
       "title": "Creator School Ramanaidu Studios",
@@ -382,6 +432,20 @@
       "count": 1,
       "highlights": [
         "Plain Style 1–12 labels; 12 posts per page in a 3-column grid with numbered pages"
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "repo": "hanuman-chalisa-website",
+      "title": "Hanuman Chalisa Website",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://hanuman-chalisa-website-kohl.vercel.app/",
+      "image": null,
+      "count": 4,
+      "highlights": [
+        "Remove the audio player and Choose audio button",
+        "Replace 3D scene with framed Hanumanji photo and four flower offerings",
+        "Drop long asset caching so style updates show immediately"
       ]
     },
     {
@@ -432,6 +496,19 @@
         "Row-ordered grid so posts read left-to-right in date order",
         "Regroup archive by real visual style; white redesign in the account's design DNA",
         "complete Fake Muchatlu (@fakemuchatlu) archive website (2018-2026)"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "repo": "hanuman-chalisa-website",
+      "title": "Hanuman Chalisa Website",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://hanuman-chalisa-website-kohl.vercel.app/",
+      "image": null,
+      "count": 2,
+      "highlights": [
+        "Rebuild Hanumanji statue from reference: heroic stance, gada on rock, crown, tail",
+        "Hanuman Chalisa website: 3D puja, Chalisa with meanings, story, temples, blog"
       ]
     },
     {
