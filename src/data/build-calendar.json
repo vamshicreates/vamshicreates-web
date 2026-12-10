@@ -2,6 +2,34 @@
   "source": "Public GitHub commits, dates shown in Asia/Kolkata",
   "entries": [
     {
+      "date": "2026-12-10",
+      "repo": "mani-g-website",
+      "title": "Mani G Website",
+      "description": "Mani G - filmmaker, writer, storyteller. Built by Vamshi Creates.",
+      "demoUrl": "https://mani-g-website.vercel.app/",
+      "image": null,
+      "count": 8,
+      "highlights": [
+        "Performance: self-host fonts, smaller images, inline essay list, long-cache headers, no hero fade",
+        "Letters: numbered 6-column grid, 3 rows, show-all button",
+        "Blog: build on-site essay pages from Substack and Medium (max 27), remove outbound links"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "repo": "sup-website",
+      "title": "Sup Website",
+      "description": "SwipeUp Productions website",
+      "demoUrl": "https://sup-website-ebon.vercel.app/",
+      "image": null,
+      "count": 3,
+      "highlights": [
+        "Speed: lazy-load below-the-fold media, smaller hero thumbs, lighter loops, 30-day asset caching",
+        "Hero: yellow neon outline on wordmark, remove blur halo",
+        "SwipeUp Productions website"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "repo": "hanuman-chalisa-website",
       "title": "Hanuman Chalisa Website",
