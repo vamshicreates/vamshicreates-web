@@ -2,6 +2,20 @@
   "source": "Public GitHub commits, dates shown in Asia/Kolkata",
   "entries": [
     {
+      "date": "2026-12-11",
+      "repo": "creator-studio-ramanaidu-primer",
+      "title": "Creator Studio Ramanaidu Primer",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://creator-studio-ramanaidu-primer.vercel.app/",
+      "image": null,
+      "count": 10,
+      "highlights": [
+        "Restore build.py and point cards at the label-free OG art",
+        "OG art: drop the text labels, illustrations only",
+        "OG art: white shadowed niche labels (green for Lifestyle), no strip"
+      ]
+    },
+    {
       "date": "2026-12-10",
       "repo": "mani-g-website",
       "title": "Mani G Website",
