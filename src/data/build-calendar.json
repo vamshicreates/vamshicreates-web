@@ -2,6 +2,20 @@
   "source": "Public GitHub commits, dates shown in Asia/Kolkata",
   "entries": [
     {
+      "date": "2026-12-12",
+      "repo": "creator-studio-ramanaidu-primer",
+      "title": "Creator Studio Ramanaidu Primer",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://creator-studio-ramanaidu-primer.vercel.app/",
+      "image": null,
+      "count": 3,
+      "highlights": [
+        "Apply pop-up form: name, email, creator type, IG/YT link, challenges -> Google Sheet via Apps Script",
+        "Remove Demo Day from dates, syllabus and copy",
+        "Cohort 1 moves to February 2027 (apply by 31 Jan 2027); remove guest names from syllabus"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "repo": "creator-studio-ramanaidu-primer",
       "title": "Creator Studio Ramanaidu Primer",
