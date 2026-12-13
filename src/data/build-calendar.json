@@ -2,6 +2,19 @@
   "source": "Public GitHub commits, dates shown in Asia/Kolkata",
   "entries": [
     {
+      "date": "2026-12-13",
+      "repo": "ee-line-chusava-ebooks",
+      "title": "Ee Line Chusava Ebooks",
+      "description": "Five free interactive e-books for filmmakers with one-click copy prompts",
+      "demoUrl": "https://ee-line-chusava-ebooks.vercel.app/",
+      "image": null,
+      "count": 2,
+      "highlights": [
+        "Fix horizontal overflow on library page",
+        "Ee Line Chusava Filmmaker's Toolkit: five interactive e-books"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "repo": "creator-studio-ramanaidu-primer",
       "title": "Creator Studio Ramanaidu Primer",
