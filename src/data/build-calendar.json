@@ -2,6 +2,18 @@
   "source": "Public GitHub commits, dates shown in Asia/Kolkata",
   "entries": [
     {
+      "date": "2026-12-18",
+      "repo": "creator-studio-ramanaidu-primer",
+      "title": "Creator Studio Ramanaidu Primer",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://creator-studio-ramanaidu-primer.vercel.app/",
+      "image": null,
+      "count": 1,
+      "highlights": [
+        "Copy refresh: incubator positioning and Creators' Studio by Ramanaidu name"
+      ]
+    },
+    {
       "date": "2026-12-13",
       "repo": "ee-line-chusava-ebooks",
       "title": "Ee Line Chusava Ebooks",
