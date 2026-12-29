@@ -2,6 +2,20 @@
   "source": "Public GitHub commits, dates shown in Asia/Kolkata",
   "entries": [
     {
+      "date": "2026-12-29",
+      "repo": "tatvamasi",
+      "title": "Tatvamasi",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://tatvamasi-pi.vercel.app/",
+      "image": null,
+      "count": 11,
+      "highlights": [
+        "changes v2 - finer crops on four stills and the phone hero, clearer rollback steps",
+        "changes v2 - full redesign from the PRD: new home, library, theme guide and a page for every song",
+        "Nav wordmark fades in only after the page heading scrolls away (one Tatvamasi at a time)"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "repo": "creator-studio-ramanaidu-primer",
       "title": "Creator Studio Ramanaidu Primer",
