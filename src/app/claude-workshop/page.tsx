@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     siteName: "VamshiCreates",
     type: "website",
     locale: "en_IN",
-    images: [{ url: "/workshop/claude-workshop-cover.png", width: 1200, height: 630 }],
+    images: [{ url: "/workshop/claude-workshop-share.png", width: 1200, height: 630 }],
   },
 };
 
@@ -112,7 +112,7 @@ const eventSchema = {
   eventStatus: "https://schema.org/EventScheduled",
   eventAttendanceMode: "https://schema.org/OnlineEventAttendanceMode",
   inLanguage: ["te", "en"],
-  image: `${SITE_URL}/workshop/claude-workshop-cover.png`,
+  image: `${SITE_URL}/workshop/claude-workshop-share.png`,
   location: { "@type": "VirtualLocation", url: `${SITE_URL}${WORKSHOP.path}/` },
   organizer: { "@type": "Person", name: "Vamshi Krishna", url: SITE_URL },
   performer: { "@type": "Person", name: "Vamshi Krishna" },
@@ -147,11 +147,21 @@ export default function ClaudeWorkshopPage() {
 
         <main id="main">
           <section className={styles.hero} aria-labelledby="workshop-title">
-            <div>
-              <h1 id="workshop-title">Put Claude to work in your business</h1>
+            <h1 id="workshop-title">Make your posters, price lists and website with Claude</h1>
+            <img
+              className={styles.heroImage}
+              src="/workshop/claude-workshop-hero.webp"
+              srcSet="/workshop/claude-workshop-hero-720.webp 720w, /workshop/claude-workshop-hero.webp 1080w"
+              sizes="(max-width: 960px) calc(100vw - 36px), 560px"
+              alt="A shop owner’s request, “Make a poster for my shop offer”, next to finished work: an offer poster, a price list, a blog and a shop website on a laptop. Vamshi Krishna, who teaches the workshop, sits in the middle."
+              width={1080}
+              height={1080}
+              fetchPriority="high"
+            />
+            <div className={styles.heroDetails}>
               <p className={styles.lead}>
-                A live workshop for business owners. I help you set up Claude, then show you how to give it real
-                work: designs, edits, blogs, even a website. You don’t need to know coding.
+                A live workshop for business owners. I help you set up Claude, then you learn to get this work done by
+                asking for it. No coding.
               </p>
               <dl className={styles.facts}>
                 <div><dt>When</dt><dd>{WORKSHOP.dayMonth}<br />{WORKSHOP.time}</dd></div>
@@ -161,16 +171,18 @@ export default function ClaudeWorkshopPage() {
               </dl>
               <RegisterButton large />
             </div>
-            <JobDemo />
           </section>
 
-          <section className={styles.section} aria-labelledby="outcomes-title">
-            <h2 id="outcomes-title">Work you can hand over</h2>
-            <dl className={styles.outcomes}>
-              {outcomes.map((item) => (
-                <div key={item.title}><dt>{item.title}</dt><dd>{item.text}</dd></div>
-              ))}
-            </dl>
+          <section className={`${styles.section} ${styles.ask}`} aria-labelledby="outcomes-title">
+            <div>
+              <h2 id="outcomes-title">You ask. Claude makes it.</h2>
+              <dl className={styles.outcomes}>
+                {outcomes.map((item) => (
+                  <div key={item.title}><dt>{item.title}</dt><dd>{item.text}</dd></div>
+                ))}
+              </dl>
+            </div>
+            <JobDemo />
           </section>
 
           <section id="learn" className={styles.section} aria-labelledby="learn-title">
