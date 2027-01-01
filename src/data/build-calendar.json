@@ -2,6 +2,20 @@
   "source": "Public GitHub commits, dates shown in Asia/Kolkata",
   "entries": [
     {
+      "date": "2027-01-01",
+      "repo": "creator-studio-ramanaidu-primer",
+      "title": "Creator Studio Ramanaidu Primer",
+      "description": "A public project by Vamshi Creates.",
+      "demoUrl": "https://creator-studio-ramanaidu-primer.vercel.app/",
+      "image": null,
+      "count": 11,
+      "highlights": [
+        "Page source: new film",
+        "Point pages to the new film, 0:41",
+        "Replace website film and its still image"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "repo": "tatvamasi",
       "title": "Tatvamasi",
